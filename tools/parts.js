@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { APPS, LINES, lean, measure, place, spot } from '../src/line.js';
 import { BOARD, FIRST, label, shape } from '../src/puzzle.js';
 
@@ -50,4 +51,5 @@ export const train = (name) => {
   return `<div class="tr ${name}" data-line="${name}" aria-hidden="true"><img class="kt" src="/p/kite-800.webp" srcset="/p/kite-800.webp 800w, /p/kite-1590.webp 1590w" sizes="(min-width:1000px) 44vw, 240px" alt="" width="1590" height="630"><svg viewBox="0 0 ${line.w} ${line.h}"><path d="${d}"/></svg>${icons}</div>`;
 };
 export const board = () => `<svg class="bd" viewBox="-10 -10 500 380" role="group" aria-label="Arrow puzzle board">${Array.from({ length: 36 }, (_, i) => `<circle cx="${i % 6 * 60 + 30}" cy="${Math.floor(i / 6) * 60 + 30}" r="3"/>`).join('')}${BOARD.map((a, k) => { const s = shape(a); return `<g class="ar${k === FIRST ? ' first' : ''}" role="button" tabindex="0" aria-label="${label(k)}"><polyline class="hit" points="${s.line}"/><polyline class="ln" points="${s.line}"/><polygon points="${s.head}"/></g>`; }).join('')}</svg>`;
-export const team = (name, sizes) => `src="/ev/${name}-1024.webp" srcset="/ev/${name}-560.webp 560w, /ev/${name}-1024.webp 1024w" sizes="${sizes}" width="1024" height="768" decoding="async"`;
+const TEAM = JSON.parse(readFileSync('tools/team.json', 'utf8')); // widths and height / width, written by tools/team.py
+export const team = (name, sizes) => { const [widths, ratio] = TEAM[name], w = widths[Math.min(1, widths.length - 1)]; return `src="/ev/${name}-${w}.webp" srcset="${widths.map((n) => `/ev/${name}-${n}.webp ${n}w`).join(', ')}" sizes="${sizes}" width="${w}" height="${Math.round(w * ratio)}" decoding="async"`; };

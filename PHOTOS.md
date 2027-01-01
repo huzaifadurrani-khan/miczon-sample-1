@@ -23,6 +23,6 @@ Examples, to be replaced: every price, the payment terms, the reply times and th
 
 `wheat.jpg` is now also used (Marketing).
 
-Team photos (`public/ev`): Miczon's own, from the albums on miczon.com, 1024 pixels wide. Used with the team's agreement, as confirmed by Huzaifa Khan on 1 January 2027. `goog1` is cropped to remove half a caption. App icons (`public/ic`): Miczon's own, from Google Play and the App Store.
+Team photos (`public/ev`): Miczon's own, given by Huzaifa Khan on 1 January 2027, except the three mango party photos, which are from miczon.com. Most are cut out of finished social media posts; `tools/team.py` lists each file and the part used. The security guards at the edges of two group photos are cropped out. App icons (`public/ic`): Miczon's own, from Google Play and the App Store.
 
 Fonts: Funnel Display and Funnel Sans, SIL Open Font License.
