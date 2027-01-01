@@ -1,4 +1,6 @@
 # Changelog
+## 0.3.1 (2027-01-01)
+The CEO, Nouman Shareef, is named on Life here and Careers.
 ## 0.3 (2027-01-01)
 New team photos on Life here and Careers, with the CEO in a full-width picture. New sections: the cricket league, and lunch and a film. Replaced: the older trip, New Year lunch, Independence Day and Google visit photos.
 ## 0.2 (2027-01-01)
