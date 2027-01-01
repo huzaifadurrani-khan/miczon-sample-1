@@ -21,4 +21,8 @@ Changes: a tiny kite was painted out of `spool.jpg`. `hill2.jpg` is `hill.jpg` w
 From miczon.com: the services, the company names and countries, the email address, 500M downloads, 200M active users, 300+ projects, 100+ people.
 Examples, to be replaced: every price, the payment terms, the reply times and the project steps. ASO comes from the brief, not from miczon.com. Kestrel is an invented customer.
 
+`wheat.jpg` is now also used (Marketing).
+
+Team photos (`public/ev`): Miczon's own, from the albums on miczon.com, 1024 pixels wide. Used with the team's agreement, as confirmed by Huzaifa Khan on 1 January 2027. `goog1` is cropped to remove half a caption. App icons (`public/ic`): Miczon's own, from Google Play and the App Store.
+
 Fonts: Funnel Display and Funnel Sans, SIL Open Font License.
